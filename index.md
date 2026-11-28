@@ -5,7 +5,7 @@ I am a member of the [Hydro project](https://hydro.run/), a Rust framework for w
 In my spare time, I love playing badminton, teaching, and listening to classical music. 
 [Here's a video](https://youtu.be/kvjLjtEr0AQ) of my senior recital at Cornell, where I performed Brahms Ballades Op. 10, Thomas Ades' _Darknesse Visible_, and Beethoven's _Appassionata_ Op. 57, one of my favorite sonatas.
 
-**I'm on the faculty job market for the 2026-2027 cycle!**
+**I'm on the faculty job market for the 2026-2027 cycle!** You can find my [Research Statement](Research_Statement.pdf) and [Teaching Statement](Teaching_Statement.pdf) here.
 
 
 <br>
